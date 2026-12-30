@@ -13,6 +13,7 @@ public sealed class Kenshi200LvlMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new LevelSettings();
         var group = context.AddSettings(settings);
         var curve = new LevelCurve(LevelRules.From(settings));

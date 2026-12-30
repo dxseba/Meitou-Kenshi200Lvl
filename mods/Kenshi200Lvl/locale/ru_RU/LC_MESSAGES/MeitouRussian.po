@@ -1,0 +1,82 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Per-skill caps"
+msgstr "Ограничения по навыкам"
+
+msgid "From this level training slows on a curve stretched up to Max Level, starting at the game's rate there. Lower: easier."
+msgstr "С этого уровня обучение замедляется на кривой, растянутой до уровня Макса, начиная со скорости игры там. Пониже: проще."
+
+msgid "This skill's own cap (Max Level when higher). Above 101 is not advised: much of the game was not made for it."
+msgstr "Предел этого навыка (если «Макс. уровень» выше, используется он). Значения выше 101 могут вызвать ошибки."
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Off: the game's own curve; a stat already above 101 then grows again, faster the further it is past 101."
+msgstr "Выключено: собственная кривая игры; стат уже выше 101, затем снова растет, быстрее, чем дальше 101."
+
+msgid "Max Level"
+msgstr "Макс. уровень"
+
+msgid "The highest level a skill or attribute reaches."
+msgstr "Наивысший уровень достигается навыком или атрибутом."
+
+msgid "Fade Level"
+msgstr "Степень затухания"
+
+msgid "Player Characters Only"
+msgstr "Только персонажи игрока"
+
+msgid "The raised caps apply only to the player's characters; everyone else keeps the game's cap of 101."
+msgstr "Повышенные пределы действуют только для персонажей игрока. Для остальных предел равен 101."
+
+msgid "Debug Console"
+msgstr "Консоль Debug"
+
+msgid "Writes the settings to the mod log at start and whenever they change."
+msgstr "Записывает настройки в журнал модов в начале и всякий раз, когда они меняются."
+
+msgid "Science Max Level"
+msgstr "Наука: макс. уровень"
+
+msgid "Engineer Max Level"
+msgstr "Инженерия: макс. уровень"
+
+msgid "WeaponSmith Max Level"
+msgstr "Ковка оружия: макс. уровень"
+
+msgid "ArmourSmith Max Level"
+msgstr "Ковка брони: макс. уровень"
+
+msgid "BowSmith Max Level"
+msgstr "Изготовление арбалетов: макс. уровень"
+
+msgid "Robotics Max Level"
+msgstr "Робототехника: макс. уровень"
+
+msgid "Labouring Max Level"
+msgstr "Труд: макс. уровень"
+
+msgid "Farming Max Level"
+msgstr "Земледелие: макс. уровень"
+
+msgid "Cooking Max Level"
+msgstr "Кулинария: макс. уровень"
+
+msgid "Medic Max Level"
+msgstr "Медицина: макс. уровень"
+
+msgid "Stealth Max Level"
+msgstr "Скрытность: макс. уровень"
+
+msgid "Thieving Max Level"
+msgstr "Воровство: макс. уровень"
+
+msgid "Assassin Max Level"
+msgstr "Убийство: макс. уровень"
+
+msgid "Lockpicking Max Level"
+msgstr "Взлом: макс. уровень"
